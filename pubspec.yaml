@@ -1,0 +1,19 @@
+name: noor_islam
+publish_to: none
+version: 1.0.0+1
+environment:
+  sdk: ">=3.6.0 <4.0.0"
+dependencies:
+  flutter: {sdk: flutter}
+  flutter_localizations: {sdk: flutter}
+  shared_preferences: ^2.3.3
+  path_provider: ^2.1.5
+  just_audio: ^0.10.4
+  just_audio_background: 0.0.1-beta.17
+flutter:
+  uses-material-design: true
+  assets: [assets/]
+  fonts:
+    - {family: Amiri, fonts: [{asset: assets/amiri.ttf}]}
+    - {family: Hafs, fonts: [{asset: assets/hafs.ttf}]}
+    - {family: Warsh, fonts: [{asset: assets/warsh.ttf}]}
